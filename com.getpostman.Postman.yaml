@@ -59,9 +59,9 @@ modules:
       - type: extra-data
         only-arches:
           - x86_64
-        url: https://dl.pstmn.io/download/version/12.38.6/linux64
-        sha256: 26a818fa794648c336169228df42b00f6ce6fa5cebb1cfe2adc4fcec5b3fa8e1
-        size: 211232243
+        url: https://dl.pstmn.io/download/version/12.39.2/linux64
+        sha256: 6ec5e00dcc0961d421c45bd5909d8f3d5e3be9a67bb06434d9ed640eaf6c5484
+        size: 213118031
         x-checker-data:
           type: json
           url: https://dl.pstmn.io/api/version/latest?platform=linux64&channel=stable
@@ -71,9 +71,9 @@ modules:
       - type: extra-data
         only-arches:
           - aarch64
-        url: https://dl.pstmn.io/download/version/12.38.6/linuxarm64
-        sha256: ae3f53d5b3f61475f5807ab1c7f60fbf6be3741caeb2f3dfe5adc660b825bf0f
-        size: 209433541
+        url: https://dl.pstmn.io/download/version/12.39.2/linuxarm64
+        sha256: aea2f8e484c575bc3e3d0202440e43ad542fd02be3663623ab07637769b7be54
+        size: 211148027
         x-checker-data:
           type: json
           url: https://dl.pstmn.io/api/version/latest?platform=linuxarm64&channel=stable
