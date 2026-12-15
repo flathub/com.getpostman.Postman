@@ -25,8 +25,11 @@
 	<name>Postman Inc.</name>
   </developer>
   <releases>
-    <release version="12.40.4" date="2026-12-11">
+    <release version="12.41.1" date="2026-12-15">
       <description></description>
+    </release>
+    <release version="12.40.4" date="2026-12-11">
+      <description/>
     </release>
     <release version="12.40.2" date="2026-12-09">
       <description/>
